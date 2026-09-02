@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     int n;
-    cout << "Enter number of subjects: ";
+    cout << "Enter number of subjects to calculate merit: ";
     cin >> n;
 
     float totalPoints = 0, totalCredits = 0;
